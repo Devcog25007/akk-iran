@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ava Kesht Khorram Export · Premium Iranian Fruit</title>
+<meta name="description" content="Ava Kesht Khorram exports premium Iranian apples, kiwi and fresh produce to markets worldwide." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&family=Vazirmatn:wght@300;400;600;800&family=Noto+Kufi+Arabic:wght@300;400;600;800&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pre-mark">AK</div>
+  <p class="pre-text" data-i18n="pre.text">Fresh from Iran</p>
+  <div class="pre-bar"><span></span></div>
+</div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <a class="brand" href="#home" aria-label="Ava Kesht Khorram">
+    <span class="brand-mark">AK</span>
+    <span class="brand-text"><b data-i18n="brand.name">Ava Kesht Khorram</b><small data-i18n="brand.tag">Fresh Produce Export</small></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#home" data-i18n="nav.home">Home</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#products" data-i18n="nav.products">Products</a>
+    <a href="#why" data-i18n="nav.why">Why Us</a>
+    <a href="#process" data-i18n="nav.process">Process</a>
+    <a href="#markets" data-i18n="nav.markets">Markets</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="header-tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="fa">فا</button>
+      <button type="button" data-lang="ar">ع</button>
+    </div>
+    <a class="btn btn-gold btn-sm magnetic" href="#contact" data-i18n="nav.quote">Get a Quote</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-i18n-aria="nav.menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="slides">
+    <div class="slide is-active">
+      <img class="poster" src="poster-hero-apples.jpg" alt="" />
+      <video src="hero-apples.mp4" muted loop playsinline preload="none"></video>
+      <div class="slide-copy">
+        <p class="eyebrow" data-i18n="hero.s1.eyebrow">Iranian Apples · Export Grade</p>
+        <h1 class="split" data-i18n="hero.s1.title">Crisp apples from the highlands of Iran</h1>
+        <p class="slide-sub" data-i18n="hero.s1.sub">Red Delicious, Golden and Gala, hand-picked, graded and cold-chained to your port.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img class="poster" src="poster-hero-kiwi.jpg" alt="" />
+      <video src="hero-kiwi.mp4" muted loop playsinline preload="none"></video>
+      <div class="slide-copy">
+        <p class="eyebrow" data-i18n="hero.s2.eyebrow">Hayward Kiwi · Northern Iran</p>
+        <h1 class="split" data-i18n="hero.s2.title">Kiwi grown by the Caspian Sea</h1>
+        <p class="slide-sub" data-i18n="hero.s2.sub">Sweet, firm Hayward kiwifruit from Gilan and Mazandaran, sized and packed to order.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img class="poster" src="poster-hero-produce.jpg" alt="" />
+      <video src="hero-produce.mp4" muted loop playsinline preload="none"></video>
+      <div class="slide-copy">
+        <p class="eyebrow" data-i18n="hero.s3.eyebrow">Fresh Fruit &amp; Vegetables</p>
+        <h1 class="split" data-i18n="hero.s3.title">One trusted source for the whole season</h1>
+        <p class="slide-sub" data-i18n="hero.s3.sub">Pomegranates, citrus, dates and vegetables, consolidated in mixed or full containers.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="orchard.jpg" alt="An Iranian orchard in full harvest" data-i18n-alt="hero.s4.alt" />
+      <div class="slide-copy">
+        <p class="eyebrow" data-i18n="hero.s4.eyebrow">From Orchard to Port</p>
+        <h1 class="split" data-i18n="hero.s4.title">Quality you can trace to the tree</h1>
+        <p class="slide-sub" data-i18n="hero.s4.sub">Direct partnerships with growers mean consistent quality, fair prices and reliable volumes.</p>
+      </div>
+    </div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-bottom">
+    <p class="rotator"><span data-i18n="hero.lead">Delivered fresh to</span> <span class="rot" id="rot"><span data-i18n="hero.rot1">Moscow</span><span data-i18n="hero.rot2">Dubai</span><span data-i18n="hero.rot3">Baghdad</span><span data-i18n="hero.rot4">Mumbai</span></span></p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold magnetic" href="#products" data-i18n="hero.cta1">Explore Products</a>
+      <a class="btn btn-ghost magnetic" href="#contact" data-i18n="hero.cta2">Request a Quote</a>
+    </div>
+    <div class="hero-nav">
+      <button type="button" class="hn-btn" id="prev" data-i18n-aria="hero.prev" aria-label="Previous slide">‹</button>
+      <div class="dots" id="dots"></div>
+      <button type="button" class="hn-btn" id="next" data-i18n-aria="hero.next" aria-label="Next slide">›</button>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#stats" data-i18n="hero.scroll">Scroll</a>
+</section>
+
+<section class="stats" id="stats">
+  <div class="stat reveal"><b data-count="3" data-suffix="">0</b><span data-i18n="stat.years">Languages we trade in</span></div>
+  <div class="stat reveal"><b data-count="6" data-suffix="">0</b><span data-i18n="stat.markets">Export regions served</span></div>
+  <div class="stat reveal"><b data-count="5" data-suffix="">0</b><span data-i18n="stat.containers">Quality-controlled steps</span></div>
+  <div class="stat reveal"><b data-count="100" data-suffix="%">0</b><span data-i18n="stat.varieties">Export-grade selection</span></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span data-i18n="mq.1">Red Delicious Apples</span><i>✦</i>
+    <span data-i18n="mq.2">Golden Apples</span><i>✦</i>
+    <span data-i18n="mq.3">Hayward Kiwi</span><i>✦</i>
+    <span data-i18n="mq.4">Pomegranates</span><i>✦</i>
+    <span data-i18n="mq.5">Citrus</span><i>✦</i>
+    <span data-i18n="mq.6">Dates</span><i>✦</i>
+  </div>
+</div>
+
+<section class="section about" id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="about.eyebrow">About Us</p>
+      <h2 class="split" data-i18n="about.title">Rooted in Iran's orchards, trusted across borders</h2>
+    </div>
+    <div class="about-copy reveal">
+      <p data-i18n="about.p1">Ava Kesht Khorram is an Iranian exporter of premium fresh fruit and vegetables. We work directly with growers in the country's finest regions, from the apple valleys of West Azerbaijan to the kiwi groves of the Caspian coast.</p>
+      <p data-i18n="about.p2">Every shipment is selected, graded, packed and cold-stored under our own supervision, with export documents and logistics handled end to end, so buyers receive exactly what they ordered, on time.</p>
+      <ul class="pillars">
+        <li data-i18n="about.k1">Direct from growers</li>
+        <li data-i18n="about.k2">Export-grade packing</li>
+        <li data-i18n="about.k3">Full documentation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section products" id="products">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-i18n="prod.eyebrow">Our Products</p>
+    <h2 class="split" data-i18n="prod.title">The finest of every Iranian season</h2>
+    <p class="sec-sub" data-i18n="prod.sub">Packed to your specification: carton, tray or bulk, with custom sizing and labelling.</p>
+  </div>
+  <div class="cards">
+    <article class="card tilt reveal">
+      <div class="card-img"><img src="apples.jpg" alt="Red Iranian apples" data-i18n-alt="prod.apple.alt" loading="lazy" /></div>
+      <div class="card-body">
+        <p class="card-season" data-i18n="prod.apple.season">Season: Sep – May</p>
+        <h3 data-i18n="prod.apple.name">Apples</h3>
+        <p data-i18n="prod.apple.desc">Red Delicious, Golden Delicious, Gala and Granny Smith from cool highland orchards.</p>
+        <p class="card-spec" data-i18n="prod.apple.spec">Sizes 60–90 mm · 18–20 kg cartons</p>
+        <a class="link-arrow" href="#contact" data-product="apple" data-i18n="prod.cta">Request a quote</a>
+      </div>
+    </article>
+    <article class="card tilt reveal">
+      <div class="card-img"><img src="kiwi.jpg" alt="Halved kiwifruit" data-i18n-alt="prod.kiwi.alt" loading="lazy" /></div>
+      <div class="card-body">
+        <p class="card-season" data-i18n="prod.kiwi.season">Season: Oct – Jun</p>
+        <h3 data-i18n="prod.kiwi.name">Kiwi</h3>
+        <p data-i18n="prod.kiwi.desc">Hayward kiwifruit from Gilan and Mazandaran, high in sugar and long in shelf life.</p>
+        <p class="card-spec" data-i18n="prod.kiwi.spec">Count 25–42 · 3 kg and 10 kg packs</p>
+        <a class="link-arrow" href="#contact" data-product="kiwi" data-i18n="prod.cta">Request a quote</a>
+      </div>
+    </article>
+    <article class="card tilt reveal">
+      <div class="card-img"><img src="produce.jpg" alt="Assorted fresh fruit and vegetables" data-i18n-alt="prod.produce.alt" loading="lazy" /></div>
+      <div class="card-body">
+        <p class="card-season" data-i18n="prod.produce.season">Season: year-round</p>
+        <h3 data-i18n="prod.produce.name">Fruit &amp; Vegetables</h3>
+        <p data-i18n="prod.produce.desc">Pomegranates, oranges, tangerines, dates, potatoes, onions and more, alone or in mixed loads.</p>
+        <p class="card-spec" data-i18n="prod.produce.spec">Mixed or full reefer containers</p>
+        <a class="link-arrow" href="#contact" data-product="produce" data-i18n="prod.cta">Request a quote</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="band">
+  <div class="band-media parallax">
+    <img class="poster" src="poster-band-fruit.jpg" alt="" />
+    <video src="band-fruit.mp4" muted loop playsinline preload="none"></video>
+  </div>
+  <div class="band-copy reveal">
+    <p class="band-quote" data-i18n="band.quote">“Freshness is not a promise. It is a process we control at every step.”</p>
+    <p class="band-sub" data-i18n="band.sub">Ava Kesht Khorram Company</p>
+  </div>
+</section>
+
+<section class="section why" id="why">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-i18n="why.eyebrow">Why Choose Us</p>
+    <h2 class="split" data-i18n="why.title">A partner built for serious buyers</h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-item reveal"><span class="why-n">01</span><h3 data-i18n="why.1.t">Consistent quality</h3><p data-i18n="why.1.d">Fruit is graded by size, color and firmness before it leaves the packhouse.</p></div>
+    <div class="why-item reveal"><span class="why-n">02</span><h3 data-i18n="why.2.t">Competitive prices</h3><p data-i18n="why.2.d">Direct sourcing from growers removes middlemen and keeps your margins healthy.</p></div>
+    <div class="why-item reveal"><span class="why-n">03</span><h3 data-i18n="why.3.t">Unbroken cold chain</h3><p data-i18n="why.3.d">Pre-cooling, cold storage and reefer transport keep produce fresh to arrival.</p></div>
+    <div class="why-item reveal"><span class="why-n">04</span><h3 data-i18n="why.4.t">Custom packing</h3><p data-i18n="why.4.d">Your cartons, labels, sizes and weights, prepared exactly as your market requires.</p></div>
+    <div class="why-item reveal"><span class="why-n">05</span><h3 data-i18n="why.5.t">Complete paperwork</h3><p data-i18n="why.5.d">Phytosanitary certificates, certificates of origin and customs clearance handled for you.</p></div>
+    <div class="why-item reveal"><span class="why-n">06</span><h3 data-i18n="why.6.t">Personal service</h3><p data-i18n="why.6.d">One direct contact who answers quickly, in English, Persian or Arabic.</p></div>
+  </div>
+</section>
+
+<section class="section process" id="process">
+  <div class="process-grid">
+    <div class="process-media reveal"><img class="parallax" src="shipping.jpg" alt="Refrigerated containers ready for shipment" data-i18n-alt="proc.alt" loading="lazy" /></div>
+    <div>
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="proc.eyebrow">How It Works</p>
+        <h2 class="split" data-i18n="proc.title">From your enquiry to your port in five steps</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3 data-i18n="proc.1.t">Enquiry</h3><p data-i18n="proc.1.d">Tell us the product, size, volume and destination.</p></li>
+        <li class="reveal"><h3 data-i18n="proc.2.t">Offer &amp; samples</h3><p data-i18n="proc.2.d">We send a price offer, photos and samples on request.</p></li>
+        <li class="reveal"><h3 data-i18n="proc.3.t">Selection &amp; packing</h3><p data-i18n="proc.3.d">Fruit is harvested, graded and packed to your specification.</p></li>
+        <li class="reveal"><h3 data-i18n="proc.4.t">Inspection &amp; documents</h3><p data-i18n="proc.4.d">Quality checks, phytosanitary and origin certificates are completed.</p></li>
+        <li class="reveal"><h3 data-i18n="proc.5.t">Shipping &amp; delivery</h3><p data-i18n="proc.5.d">Reefer trucks or containers deliver by land or sea, tracked to arrival.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section markets" id="markets">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-i18n="mkt.eyebrow">Export Markets</p>
+    <h2 class="split" data-i18n="mkt.title">Iranian freshness on tables across three continents</h2>
+    <p class="sec-sub" data-i18n="mkt.sub">We ship by road and sea, and welcome enquiries from new markets.</p>
+  </div>
+  <ul class="mkt-list">
+    <li class="reveal"><h3 data-i18n="mkt.1.n">Russia &amp; CIS</h3><p data-i18n="mkt.1.d">By road and Caspian sea routes</p></li>
+    <li class="reveal"><h3 data-i18n="mkt.2.n">Iraq</h3><p data-i18n="mkt.2.d">Direct reefer trucks across the border</p></li>
+    <li class="reveal"><h3 data-i18n="mkt.3.n">UAE &amp; Gulf States</h3><p data-i18n="mkt.3.d">Via Bandar Abbas to Jebel Ali and beyond</p></li>
+    <li class="reveal"><h3 data-i18n="mkt.4.n">Central Asia</h3><p data-i18n="mkt.4.d">Kazakhstan, Uzbekistan, Turkmenistan</p></li>
+    <li class="reveal"><h3 data-i18n="mkt.5.n">India &amp; South Asia</h3><p data-i18n="mkt.5.d">Reefer containers by sea</p></li>
+    <li class="reveal"><h3 data-i18n="mkt.6.n">New markets</h3><p data-i18n="mkt.6.d">Europe, Africa and East Asia on request</p></li>
+  </ul>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow" data-i18n="ct.eyebrow">Contact</p>
+      <h2 class="split" data-i18n="ct.title">Let's plan your next shipment</h2>
+      <p class="sec-sub" data-i18n="ct.sub">Send your requirements and receive an offer within one business day.</p>
+      <div class="person">
+        <span class="person-mark">H</span>
+        <div>
+          <p class="person-name" data-i18n="ct.person">Mr. Hossein</p>
+          <p class="person-role" data-i18n="ct.role">Sales &amp; Export</p>
+          <a class="person-phone" href="tel:+989011331855" dir="ltr">+98 901 133 1855</a>
+        </div>
+      </div>
+      <a class="btn btn-gold magnetic" href="https://wa.me/989011331855" target="_blank" rel="noopener" data-i18n="ct.wa">Chat on WhatsApp</a>
+    </div>
+    <form class="form reveal" id="form" novalidate>
+      <label><span data-i18n="f.name">Full name</span><input name="name" required autocomplete="name" data-i18n-ph="f.ph.name" placeholder="Your name" /></label>
+      <label><span data-i18n="f.company">Company</span><input name="company" autocomplete="organization" data-i18n-ph="f.ph.company" placeholder="Company name" /></label>
+      <label><span data-i18n="f.country">Country</span><input name="country" required autocomplete="country-name" data-i18n-ph="f.ph.country" placeholder="Destination country" /></label>
+      <label><span data-i18n="f.product">Product</span>
+        <select name="product" id="product">
+          <option value="apple" data-i18n="f.opt.apple">Apples</option>
+          <option value="kiwi" data-i18n="f.opt.kiwi">Kiwi</option>
+          <option value="produce" data-i18n="f.opt.produce">Fruit &amp; Vegetables</option>
+          <option value="mixed" data-i18n="f.opt.mixed">Mixed container</option>
+        </select>
+      </label>
+      <label class="full"><span data-i18n="f.volume">Volume</span><input name="volume" data-i18n-ph="f.ph.volume" placeholder="e.g. 2 containers / month" /></label>
+      <label class="full"><span data-i18n="f.message">Message</span><textarea name="message" rows="4" data-i18n-ph="f.ph.message" placeholder="Sizes, packing, delivery date…"></textarea></label>
+      <p class="form-err full" id="form-err" role="alert" hidden data-i18n="f.err">Please enter your name and country.</p>
+      <button class="btn btn-gold full magnetic" type="submit" data-i18n="f.submit">Send via WhatsApp</button>
+      <p class="form-note full" data-i18n="f.note">Your request opens in WhatsApp, ready to send to Mr. Hossein.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="foot-grid">
+    <div>
+      <a class="brand" href="#home"><span class="brand-mark">AK</span><span class="brand-text"><b data-i18n="brand.name">Ava Kesht Khorram</b><small data-i18n="brand.tag">Fresh Produce Export</small></span></a>
+      <p class="foot-about" data-i18n="ft.about">Premium Iranian apples, kiwi and fresh produce for importers and wholesalers worldwide.</p>
+    </div>
+    <div>
+      <h4 data-i18n="ft.links">Explore</h4>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#products" data-i18n="nav.products">Products</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#markets" data-i18n="nav.markets">Markets</a>
+    </div>
+    <div>
+      <h4 data-i18n="ft.contact">Contact</h4>
+      <p data-i18n="ct.person">Mr. Hossein</p>
+      <a href="tel:+989011331855" dir="ltr">+98 901 133 1855</a>
+      <a href="https://wa.me/989011331855" target="_blank" rel="noopener" data-i18n="ft.wa">WhatsApp</a>
+    </div>
+  </div>
+  <p class="foot-legal" data-i18n="ft.rights">© 2025 Ava Kesht Khorram. All rights reserved.</p>
+</footer>
+
+<a class="fab fab-wa" href="https://wa.me/989011331855" target="_blank" rel="noopener" data-i18n-aria="fab.wa" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+</a>
+<button class="fab fab-top" id="toTop" type="button" data-i18n-aria="fab.top" aria-label="Back to top">↑</button>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
