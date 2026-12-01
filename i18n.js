@@ -47,7 +47,7 @@ window.I18N = {
     "f.volume": "Volume", "f.ph.volume": "e.g. 2 containers / month", "f.message": "Message", "f.ph.message": "Sizes, packing, delivery date…",
     "f.err": "Please enter your name and country.", "f.submit": "Send via WhatsApp", "f.note": "Your request opens in WhatsApp, ready to send to Mr. Hossein.",
     "wa.hello": "Hello Mr. Hossein, I would like a quote from Ava Kesht Khorram.",
-    "ft.about": "Premium Iranian apples, kiwi and fresh produce for importers and wholesalers worldwide.", "ft.links": "Explore", "ft.contact": "Contact", "ft.wa": "WhatsApp", "ft.rights": "© 2025 Ava Kesht Khorram. All rights reserved.",
+    "ft.about": "Premium Iranian apples, kiwi and fresh produce for importers and wholesalers worldwide.", "ft.links": "Explore", "ft.contact": "Contact", "ft.wa": "WhatsApp", "ft.rights": "© 2026 Ava Kesht Khorram. All rights reserved.",
     "fab.wa": "Chat on WhatsApp", "fab.top": "Back to top"
   },
   fa: {
@@ -98,7 +98,7 @@ window.I18N = {
     "f.volume": "حجم", "f.ph.volume": "مثلاً ۲ کانتینر در ماه", "f.message": "پیام", "f.ph.message": "سایز، بسته‌بندی، زمان تحویل…",
     "f.err": "لطفاً نام و کشور خود را وارد کنید.", "f.submit": "ارسال از طریق واتساپ", "f.note": "درخواست شما در واتساپ باز می‌شود و آماده ارسال برای آقای حسین است.",
     "wa.hello": "سلام آقای حسین، مایل به دریافت استعلام قیمت از آوا کشت خرم هستم.",
-    "ft.about": "سیب، کیوی و محصولات تازه ممتاز ایرانی برای واردکنندگان و عمده‌فروشان در سراسر جهان.", "ft.links": "پیوندها", "ft.contact": "تماس", "ft.wa": "واتساپ", "ft.rights": "© ۲۰۲۵ آوا کشت خرم. تمامی حقوق محفوظ است.",
+    "ft.about": "سیب، کیوی و محصولات تازه ممتاز ایرانی برای واردکنندگان و عمده‌فروشان در سراسر جهان.", "ft.links": "پیوندها", "ft.contact": "تماس", "ft.wa": "واتساپ", "ft.rights": "© ۲۰۲۶ آوا کشت خرم. تمامی حقوق محفوظ است.",
     "fab.wa": "گفتگو در واتساپ", "fab.top": "بازگشت به بالا"
   },
   ar: {
@@ -149,7 +149,7 @@ window.I18N = {
     "f.volume": "الكمية", "f.ph.volume": "مثلاً: حاويتان شهرياً", "f.message": "الرسالة", "f.ph.message": "المقاسات، التعبئة، موعد التسليم…",
     "f.err": "يرجى إدخال اسمك ودولتك.", "f.submit": "أرسل عبر واتساب", "f.note": "يُفتح طلبك في واتساب جاهزاً للإرسال إلى السيد حسين.",
     "wa.hello": "مرحباً سيد حسين، أرغب في الحصول على عرض سعر من آوا كشت خرم.",
-    "ft.about": "تفاح وكيوي ومنتجات طازجة إيرانية فاخرة للمستوردين وتجار الجملة حول العالم.", "ft.links": "روابط", "ft.contact": "تواصل", "ft.wa": "واتساب", "ft.rights": "© 2025 آوا كشت خرم. جميع الحقوق محفوظة.",
+    "ft.about": "تفاح وكيوي ومنتجات طازجة إيرانية فاخرة للمستوردين وتجار الجملة حول العالم.", "ft.links": "روابط", "ft.contact": "تواصل", "ft.wa": "واتساب", "ft.rights": "© 2026 آوا كشت خرم. جميع الحقوق محفوظة.",
     "fab.wa": "تحدث عبر واتساب", "fab.top": "العودة إلى الأعلى"
   }
 };
