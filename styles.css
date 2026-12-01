@@ -285,3 +285,6 @@ video.ready{opacity:1}
 .rotator{font-size:clamp(17px,1.4vw,24px)}
 @media (max-width:760px){.slide-copy{top:auto}.hero h1{font-size:clamp(30px,8.6vw,44px)}.slide-sub{font-size:15px}}
 @media (max-height:700px) and (min-width:761px){.hero h1{font-size:clamp(32px,4vw,60px)}.slide-sub{display:none}}
+/* top safety: never collide with header on short screens */
+.slide-copy{max-height:calc(100% - var(--hb,190px) - 200px);display:flex;flex-direction:column;justify-content:flex-end}
+@media (max-height:620px){.hero h1{font-size:clamp(28px,3.4vw,46px)}.eyebrow{display:none}}
