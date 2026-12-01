@@ -245,3 +245,8 @@
   window.addEventListener("load", function () { setTimeout(done, reduced ? 0 : 500); });
   setTimeout(done, 2500);
 })();
+
+/* keep hero copy clear of the bottom bar */
+(function(){var hb=document.querySelector('.hero-bottom'),hero=document.querySelector('.hero');if(!hb||!hero)return;
+function set(){hero.style.setProperty('--hb',hb.offsetHeight+'px')}set();
+if(window.ResizeObserver)new ResizeObserver(set).observe(hb);window.addEventListener('resize',set);})();
